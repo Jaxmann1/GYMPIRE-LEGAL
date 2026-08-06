@@ -1,0 +1,2 @@
+# GYMPIRE-LEGAL
+Legals der App "GYMPIRE"
